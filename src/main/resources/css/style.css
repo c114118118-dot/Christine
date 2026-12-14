@@ -1,0 +1,57 @@
+
+/* 整個視窗背景 */
+.root {
+    -fx-background-color: #EAF3FC;
+    -fx-padding: 25px;
+}
+
+/* 標題 */
+.title {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #185DA8;
+}
+
+/* 一般文字 */
+.label {
+    -fx-font-size: 15px;
+    -fx-text-fill: #333333;
+}
+
+/* 輸入框 */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #A9C9E8;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+    -fx-font-size: 15px;
+}
+
+/* 輸入框點擊效果 */
+.text-field:focused {
+    -fx-border-color: #2878D0;
+    -fx-border-width: 2px;
+}
+
+/* 計算按鈕 */
+.button {
+    -fx-background-color: #2878D0;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 25px;
+}
+
+/* 滑鼠移到按鈕 */
+.button:hover {
+    -fx-background-color: #185DA8;
+}
+
+/* 電費結果 */
+.result {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1769B0;
+}
